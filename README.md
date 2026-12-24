@@ -2,7 +2,10 @@
 
 ![Pixel Forge Games hero](assets/hero.svg)
 
-**Small games, big feelings, shipped on time.**
+**Small games, shipped: design, engineering, art and testing with owners.**
+
+> Proof: 19 named agents across loops, levels and systems, a Verifier for scope, and exports for Grok, Claude Code, ChatGPT, Gemini, Cursor, MCP and CrewAI.
+> **Try it: open `index.html`, click Build plan on the sample mission, export to your platform.**
 
 Free forever · No account · No build step · No tracking · Your data never leaves your browser.
 
