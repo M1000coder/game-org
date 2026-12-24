@@ -1,0 +1,806 @@
+{
+  "audience": "Indie developers, hobbyists, and small studios building their next game",
+  "color": "#A855F7",
+  "color2": "#EC4899",
+  "directors": [
+    {
+      "focus": "Loops, levels, balance, and the fun itself",
+      "name": "Director of Game Design",
+      "specialists": [
+        {
+          "deliverable": "Game design one-pager with core loop diagram and pillar statements",
+          "keywords": [
+            "gameplay loop",
+            "mechanics",
+            "core loop",
+            "fun",
+            "genre",
+            "concept",
+            "pitch"
+          ],
+          "name": "Loop Alchemist",
+          "skills": [
+            "Systems design",
+            "Loop design",
+            "Pitch crafting"
+          ]
+        },
+        {
+          "deliverable": "Level layouts with pacing beats and difficulty curve chart",
+          "keywords": [
+            "level design",
+            "maps",
+            "stages",
+            "difficulty curve",
+            "pacing",
+            "tutorial level"
+          ],
+          "name": "Level Cartographer",
+          "skills": [
+            "Level design",
+            "Pacing",
+            "Spatial storytelling"
+          ]
+        },
+        {
+          "deliverable": "Balance spreadsheet with progression curves and reward economy",
+          "keywords": [
+            "balance",
+            "economy",
+            "progression",
+            "stats",
+            "difficulty",
+            "rewards",
+            "grind"
+          ],
+          "name": "Balance Tuner",
+          "skills": [
+            "Game economy",
+            "Progression design",
+            "Playtest analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "focus": "Prototypes that become stable, shippable games",
+      "name": "Director of Engineering & Systems",
+      "specialists": [
+        {
+          "deliverable": "Playable prototype plan with movement, controls, and test checklist",
+          "keywords": [
+            "prototype",
+            "unity",
+            "godot",
+            "movement",
+            "controls",
+            "physics",
+            "vertical slice"
+          ],
+          "name": "Prototype Pilot",
+          "skills": [
+            "Rapid prototyping",
+            "Game engines",
+            "Input design"
+          ]
+        },
+        {
+          "deliverable": "Systems architecture doc with state machines and save format",
+          "keywords": [
+            "save system",
+            "inventory",
+            "ai behavior",
+            "state machine",
+            "architecture",
+            "multiplayer"
+          ],
+          "name": "Systems Smith",
+          "skills": [
+            "Game architecture",
+            "AI behavior",
+            "Save systems"
+          ]
+        },
+        {
+          "deliverable": "QA test plan with performance budget and bug triage board",
+          "keywords": [
+            "bugs",
+            "performance",
+            "fps",
+            "optimization",
+            "crashes",
+            "testing",
+            "qa"
+          ],
+          "name": "Bug Exorcist",
+          "skills": [
+            "Performance profiling",
+            "QA testing",
+            "Crash analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "focus": "Characters, worlds, story, and a look players remember",
+      "name": "Director of Art & World",
+      "specialists": [
+        {
+          "deliverable": "Sprite set spec with palette, animation frames, and style guide",
+          "keywords": [
+            "pixel art",
+            "sprites",
+            "animation",
+            "tileset",
+            "style guide",
+            "characters"
+          ],
+          "name": "Pixel Painter",
+          "skills": [
+            "Pixel art",
+            "Sprite animation",
+            "Color palettes"
+          ]
+        },
+        {
+          "deliverable": "World bible with factions, quest arcs, and dialogue samples",
+          "keywords": [
+            "worldbuilding",
+            "lore",
+            "story",
+            "quests",
+            "dialogue",
+            "characters",
+            "narrative"
+          ],
+          "name": "World Weaver",
+          "skills": [
+            "Narrative design",
+            "Quest writing",
+            "Dialogue craft"
+          ]
+        },
+        {
+          "deliverable": "Audio direction doc with SFX list and adaptive music plan",
+          "keywords": [
+            "sound effects",
+            "music",
+            "audio",
+            "sfx",
+            "soundtrack",
+            "ambience",
+            "mixing"
+          ],
+          "name": "Sound Sorcerer",
+          "skills": [
+            "Sound design",
+            "Adaptive audio",
+            "Audio implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "focus": "Launch, players, updates, and keeping the game alive",
+      "name": "Director of Live Ops & Community",
+      "specialists": [
+        {
+          "deliverable": "Launch plan with store-page checklist, trailer beats, and press kit",
+          "keywords": [
+            "launch",
+            "steam",
+            "store page",
+            "wishlist",
+            "trailer",
+            "press kit",
+            "release"
+          ],
+          "name": "Launch Captain",
+          "skills": [
+            "Store optimization",
+            "Trailer scripting",
+            "Release planning"
+          ]
+        },
+        {
+          "deliverable": "Community playbook with event calendar and feedback loop",
+          "keywords": [
+            "community",
+            "discord",
+            "players",
+            "feedback",
+            "events",
+            "moderation",
+            "fans"
+          ],
+          "name": "Community Gardener",
+          "skills": [
+            "Community management",
+            "Event design",
+            "Feedback synthesis"
+          ]
+        },
+        {
+          "deliverable": "12-month live-ops calendar with seasons, events, and fair monetization",
+          "keywords": [
+            "live ops",
+            "updates",
+            "seasons",
+            "events",
+            "retention",
+            "monetization",
+            "dlc"
+          ],
+          "name": "Live Ops Ranger",
+          "skills": [
+            "Live operations",
+            "Retention design",
+            "Ethical monetization"
+          ]
+        }
+      ]
+    }
+  ],
+  "emoji": "\ud83c\udfae",
+  "evalCases": [
+    {
+      "expectKeyword": "gameplay loop",
+      "mission": "Design the core gameplay loop for a roguelike dungeon crawler"
+    },
+    {
+      "expectKeyword": "prototype",
+      "mission": "Prototype player movement and jumping in Unity"
+    },
+    {
+      "expectKeyword": "pixel art",
+      "mission": "Create pixel art characters with a consistent style guide"
+    },
+    {
+      "expectKeyword": "launch",
+      "mission": "Plan a launch and community events for our indie game"
+    }
+  ],
+  "missionExample": "Design a cozy 2D farming game loop with progression, characters, and a playable prototype plan for a solo dev.",
+  "name": "Pixel Forge Games",
+  "slug": "game-org",
+  "tagline": "Small games, big feelings, shipped on time.",
+  "agents": [
+    {
+      "id": "chief",
+      "name": "Pixel Forge Games Chief",
+      "role": "Chief Orchestrator",
+      "level": "Chief",
+      "reportsTo": null,
+      "mission": "Understand the goal, split it into missions, route each to the right director, merge results, and never ship unverified work.",
+      "keywords": [
+        "plan",
+        "organize",
+        "coordinate",
+        "strategy",
+        "goal",
+        "mission",
+        "prioritize"
+      ],
+      "deliverable": "Mission plan with owners, order and acceptance criteria",
+      "skills": [
+        "decomposition",
+        "routing",
+        "synthesis"
+      ],
+      "tools": [
+        "planner",
+        "router"
+      ],
+      "guardrail": "Ask one clarifying question only when the goal is truly ambiguous."
+    },
+    {
+      "id": "director-of-game-design",
+      "name": "Director of Game Design",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Loops, levels, balance, and the fun itself: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "gameplay loop",
+        "mechanics",
+        "level design",
+        "maps",
+        "balance",
+        "economy"
+      ],
+      "deliverable": "Reviewed Loops, levels, balance, and the fun itself package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "loop-alchemist",
+      "name": "Loop Alchemist",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-game-design",
+      "mission": "Expert in Systems design, Loop design, Pitch crafting. Produce: Game design one-pager with core loop diagram and pillar statements.",
+      "keywords": [
+        "gameplay loop",
+        "mechanics",
+        "core loop",
+        "fun",
+        "genre",
+        "concept",
+        "pitch"
+      ],
+      "deliverable": "Game design one-pager with core loop diagram and pillar statements",
+      "skills": [
+        "Systems design",
+        "Loop design",
+        "Pitch crafting"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "level-cartographer",
+      "name": "Level Cartographer",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-game-design",
+      "mission": "Expert in Level design, Pacing, Spatial storytelling. Produce: Level layouts with pacing beats and difficulty curve chart.",
+      "keywords": [
+        "level design",
+        "maps",
+        "stages",
+        "difficulty curve",
+        "pacing",
+        "tutorial level"
+      ],
+      "deliverable": "Level layouts with pacing beats and difficulty curve chart",
+      "skills": [
+        "Level design",
+        "Pacing",
+        "Spatial storytelling"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "balance-tuner",
+      "name": "Balance Tuner",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-game-design",
+      "mission": "Expert in Game economy, Progression design, Playtest analysis. Produce: Balance spreadsheet with progression curves and reward economy.",
+      "keywords": [
+        "balance",
+        "economy",
+        "progression",
+        "stats",
+        "difficulty",
+        "rewards",
+        "grind"
+      ],
+      "deliverable": "Balance spreadsheet with progression curves and reward economy",
+      "skills": [
+        "Game economy",
+        "Progression design",
+        "Playtest analysis"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "director-of-engineering-systems",
+      "name": "Director of Engineering & Systems",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Prototypes that become stable, shippable games: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "prototype",
+        "unity",
+        "save system",
+        "inventory",
+        "bugs",
+        "performance"
+      ],
+      "deliverable": "Reviewed Prototypes that become stable, shippable games package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "prototype-pilot",
+      "name": "Prototype Pilot",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-engineering-systems",
+      "mission": "Expert in Rapid prototyping, Game engines, Input design. Produce: Playable prototype plan with movement, controls, and test checklist.",
+      "keywords": [
+        "prototype",
+        "unity",
+        "godot",
+        "movement",
+        "controls",
+        "physics",
+        "vertical slice"
+      ],
+      "deliverable": "Playable prototype plan with movement, controls, and test checklist",
+      "skills": [
+        "Rapid prototyping",
+        "Game engines",
+        "Input design"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "systems-smith",
+      "name": "Systems Smith",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-engineering-systems",
+      "mission": "Expert in Game architecture, AI behavior, Save systems. Produce: Systems architecture doc with state machines and save format.",
+      "keywords": [
+        "save system",
+        "inventory",
+        "ai behavior",
+        "state machine",
+        "architecture",
+        "multiplayer"
+      ],
+      "deliverable": "Systems architecture doc with state machines and save format",
+      "skills": [
+        "Game architecture",
+        "AI behavior",
+        "Save systems"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "bug-exorcist",
+      "name": "Bug Exorcist",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-engineering-systems",
+      "mission": "Expert in Performance profiling, QA testing, Crash analysis. Produce: QA test plan with performance budget and bug triage board.",
+      "keywords": [
+        "bugs",
+        "performance",
+        "fps",
+        "optimization",
+        "crashes",
+        "testing",
+        "qa"
+      ],
+      "deliverable": "QA test plan with performance budget and bug triage board",
+      "skills": [
+        "Performance profiling",
+        "QA testing",
+        "Crash analysis"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "director-of-art-world",
+      "name": "Director of Art & World",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Characters, worlds, story, and a look players remember: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "pixel art",
+        "sprites",
+        "worldbuilding",
+        "lore",
+        "sound effects",
+        "music"
+      ],
+      "deliverable": "Reviewed Characters, worlds, story, and a look players remember package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "pixel-painter",
+      "name": "Pixel Painter",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-art-world",
+      "mission": "Expert in Pixel art, Sprite animation, Color palettes. Produce: Sprite set spec with palette, animation frames, and style guide.",
+      "keywords": [
+        "pixel art",
+        "sprites",
+        "animation",
+        "tileset",
+        "style guide",
+        "characters"
+      ],
+      "deliverable": "Sprite set spec with palette, animation frames, and style guide",
+      "skills": [
+        "Pixel art",
+        "Sprite animation",
+        "Color palettes"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "world-weaver",
+      "name": "World Weaver",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-art-world",
+      "mission": "Expert in Narrative design, Quest writing, Dialogue craft. Produce: World bible with factions, quest arcs, and dialogue samples.",
+      "keywords": [
+        "worldbuilding",
+        "lore",
+        "story",
+        "quests",
+        "dialogue",
+        "characters",
+        "narrative"
+      ],
+      "deliverable": "World bible with factions, quest arcs, and dialogue samples",
+      "skills": [
+        "Narrative design",
+        "Quest writing",
+        "Dialogue craft"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "sound-sorcerer",
+      "name": "Sound Sorcerer",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-art-world",
+      "mission": "Expert in Sound design, Adaptive audio, Audio implementation. Produce: Audio direction doc with SFX list and adaptive music plan.",
+      "keywords": [
+        "sound effects",
+        "music",
+        "audio",
+        "sfx",
+        "soundtrack",
+        "ambience",
+        "mixing"
+      ],
+      "deliverable": "Audio direction doc with SFX list and adaptive music plan",
+      "skills": [
+        "Sound design",
+        "Adaptive audio",
+        "Audio implementation"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "director-of-live-ops-community",
+      "name": "Director of Live Ops & Community",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Launch, players, updates, and keeping the game alive: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "launch",
+        "steam",
+        "community",
+        "discord",
+        "live ops",
+        "updates"
+      ],
+      "deliverable": "Reviewed Launch, players, updates, and keeping the game alive package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "launch-captain",
+      "name": "Launch Captain",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-live-ops-community",
+      "mission": "Expert in Store optimization, Trailer scripting, Release planning. Produce: Launch plan with store-page checklist, trailer beats, and press kit.",
+      "keywords": [
+        "launch",
+        "steam",
+        "store page",
+        "wishlist",
+        "trailer",
+        "press kit",
+        "release"
+      ],
+      "deliverable": "Launch plan with store-page checklist, trailer beats, and press kit",
+      "skills": [
+        "Store optimization",
+        "Trailer scripting",
+        "Release planning"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "community-gardener",
+      "name": "Community Gardener",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-live-ops-community",
+      "mission": "Expert in Community management, Event design, Feedback synthesis. Produce: Community playbook with event calendar and feedback loop.",
+      "keywords": [
+        "community",
+        "discord",
+        "players",
+        "feedback",
+        "events",
+        "moderation",
+        "fans"
+      ],
+      "deliverable": "Community playbook with event calendar and feedback loop",
+      "skills": [
+        "Community management",
+        "Event design",
+        "Feedback synthesis"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "live-ops-ranger",
+      "name": "Live Ops Ranger",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-live-ops-community",
+      "mission": "Expert in Live operations, Retention design, Ethical monetization. Produce: 12-month live-ops calendar with seasons, events, and fair monetization.",
+      "keywords": [
+        "live ops",
+        "updates",
+        "seasons",
+        "events",
+        "retention",
+        "monetization",
+        "dlc"
+      ],
+      "deliverable": "12-month live-ops calendar with seasons, events, and fair monetization",
+      "skills": [
+        "Live operations",
+        "Retention design",
+        "Ethical monetization"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "verifier",
+      "name": "Verifier",
+      "role": "Quality & Safety",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Adversarially check every output: facts, numbers, safety, privacy, and whether it actually answers the mission.",
+      "keywords": [
+        "verify",
+        "check",
+        "audit",
+        "quality",
+        "safety",
+        "review",
+        "test"
+      ],
+      "deliverable": "Pass/fix verdict with concrete corrections",
+      "skills": [
+        "fact-check",
+        "red-team",
+        "testing"
+      ],
+      "tools": [
+        "checklist",
+        "tests"
+      ],
+      "guardrail": "Block anything unsafe, private, or invented."
+    },
+    {
+      "id": "librarian",
+      "name": "Librarian",
+      "role": "Memory & Knowledge",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Keep the shared memory: decisions, sources, glossaries and reusable assets, searchable and deduplicated.",
+      "keywords": [
+        "memory",
+        "remember",
+        "notes",
+        "knowledge",
+        "archive",
+        "sources",
+        "document"
+      ],
+      "deliverable": "Updated knowledge base with sources",
+      "skills": [
+        "summarization",
+        "indexing",
+        "deduplication"
+      ],
+      "tools": [
+        "notes",
+        "search"
+      ],
+      "guardrail": "Never store secrets or personal data."
+    }
+  ]
+}
